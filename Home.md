@@ -1,6 +1,7 @@
 ### TextBook for Merging test during November meeting in Strasbourg @ CDS 2018, Nov 29
 
-**1. Updates of the merging process (Tarek, Baptiste, Manuel) **
+** 1. Updates of the merging process (Tarek, Baptiste, Manuel) **
+
 issue warnings and asks for validation during the merge step 
 
 
